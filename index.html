@@ -102,7 +102,7 @@
                 </h1>
 
                 <p class="text-lg sm:text-xl text-slate-300 mb-10 leading-relaxed font-normal">
-                    MapDroid kini hadir untuk <strong>Android</strong> dan <strong>iOS</strong> dengan tampilan dan fitur yang sama persis — ditenagai oleh <strong>MapLibre Native SDK</strong> untuk rendering peta vektor berkinerja tinggi, mulus, dan bebas lisensi berbayar.
+                    MapDroid kini hadir untuk <strong>Android</strong> dan <strong>iOS</strong> dengan tampilan dan fitur yang selaras, ditenagai <strong>MapLibre Native SDK</strong> serta terhubung langsung ke arsip <strong>PMTiles MVT</strong> di Supabase Storage.
                 </p>
 
                 <!-- Dual Platform Download CTA -->
@@ -142,30 +142,30 @@
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center divide-y sm:divide-y-0 sm:divide-x divide-slate-700/60">
                     <div class="px-2 py-2">
                         <span class="text-xs font-medium text-slate-400 uppercase tracking-wider block mb-1">Versi Rilis</span>
-                        <div id="release-name" class="text-base sm:text-lg font-bold text-blue-400 flex items-center justify-center gap-1.5">
-                            <i class="fa-solid fa-tag text-xs"></i>
-                            <span>Memuat...</span>
+                        <div class="text-base sm:text-lg font-bold text-blue-400 flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-tag text-xs" aria-hidden="true"></i>
+                            <span id="release-name">Memuat...</span>
                         </div>
                     </div>
                     <div class="px-2 py-2">
                         <span class="text-xs font-medium text-slate-400 uppercase tracking-wider block mb-1">Tanggal Rilis</span>
-                        <div id="release-date" class="text-xs sm:text-sm font-semibold text-slate-200 flex items-center justify-center gap-1.5">
-                            <i class="fa-regular fa-calendar-check text-xs text-cyan-400"></i>
-                            <span>Memuat...</span>
+                        <div class="text-xs sm:text-sm font-semibold text-slate-200 flex items-center justify-center gap-1.5">
+                            <i class="fa-regular fa-calendar-check text-xs text-cyan-400" aria-hidden="true"></i>
+                            <span id="release-date">Memuat...</span>
                         </div>
                     </div>
                     <div class="px-2 py-2">
                         <span class="text-xs font-medium text-slate-400 uppercase tracking-wider block mb-1">Ukuran APK (Android)</span>
-                        <div id="apk-size" class="text-base sm:text-lg font-bold text-emerald-400 flex items-center justify-center gap-1.5">
-                            <i class="fa-brands fa-android text-sm"></i>
-                            <span>Memuat...</span>
+                        <div class="text-base sm:text-lg font-bold text-emerald-400 flex items-center justify-center gap-1.5">
+                            <i class="fa-brands fa-android text-sm" aria-hidden="true"></i>
+                            <span id="apk-size">Memuat...</span>
                         </div>
                     </div>
                     <div class="px-2 py-2">
                         <span class="text-xs font-medium text-slate-400 uppercase tracking-wider block mb-1">Ukuran IPA (iOS)</span>
-                        <div id="ipa-size" class="text-base sm:text-lg font-bold text-cyan-400 flex items-center justify-center gap-1.5">
-                            <i class="fa-brands fa-apple text-sm"></i>
-                            <span>Memuat...</span>
+                        <div class="text-base sm:text-lg font-bold text-cyan-400 flex items-center justify-center gap-1.5">
+                            <i class="fa-brands fa-apple text-sm" aria-hidden="true"></i>
+                            <span id="ipa-size">Memuat...</span>
                         </div>
                     </div>
                 </div>
@@ -334,9 +334,9 @@
                     <div class="w-12 h-12 rounded-2xl bg-cyan-600/20 text-cyan-400 flex items-center justify-center text-xl mb-6">
                         <i class="fa-solid fa-compass"></i>
                     </div>
-                    <h3 class="text-xl font-bold text-white mb-3">Kontrol & Posisi Identik</h3>
+                    <h3 class="text-xl font-bold text-white mb-3">Terhubung ke PMTiles MVT</h3>
                     <p class="text-slate-400 text-sm leading-relaxed">
-                        Kedua platform memiliki kontrol floating action zoom in, zoom out, tombol reset kamera ke seluruh wilayah kepulauan Indonesia, dan deteksi koordinat saat peta diketuk.
+                        Kedua platform memuat arsip Vector Tiles Kecamatan Sukasari dari Supabase Storage secara native, lengkap dengan tombol zoom, reset kamera, dan inspeksi atribut fitur saat peta diketuk.
                     </p>
                 </div>
 
