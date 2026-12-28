@@ -6,7 +6,7 @@ options:
 packages:
   MapLibre:
     url: https://github.com/maplibre/maplibre-gl-native-distribution
-    from: 6.0.0
+    from: 6.10.0
 targets:
   MapDroid:
     type: application
